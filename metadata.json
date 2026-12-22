@@ -1,0 +1,6 @@
+{
+  "name": "Mahadev Car Rental – Jodhpur",
+  "description": "Premium self-drive, chauffeur-driven, SUV, and luxury car rentals in Jodhpur, Rajasthan. Explore our fleet and book directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
