@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #050505;
+  --color-surface: #101010;
+  --color-surface-elevated: #141416;
+  --color-gold: #D4AF37;
+  --color-gold-soft: #E5C76B;
+  --color-cyan-accent: #00D5E8;
+  --color-cyan-deep: #0B4F5A;
+  --color-text-muted: #A0A0A0;
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #050505;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #050505;
+    color: #ffffff;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgba(0, 213, 232, 0.28);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #00D5E8;
+    outline-offset: 2px;
+  }
+
+  /* Dark native date picker icon tweak */
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.85) sepia(0.2) saturate(2) hue-rotate(150deg);
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.showroom-glass {
+  background: linear-gradient(145deg, rgba(18, 20, 22, 0.88), rgba(8, 8, 10, 0.94));
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.showroom-gold-border {
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.showroom-cyan-btn {
+  background: linear-gradient(180deg, rgba(0, 213, 232, 0.22) 0%, rgba(10, 56, 66, 0.9) 100%);
+  border: 1px solid rgba(0, 213, 232, 0.55);
+  box-shadow: 0 0 24px rgba(0, 213, 232, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.showroom-cyan-btn:hover {
+  background: linear-gradient(180deg, rgba(0, 213, 232, 0.36) 0%, rgba(13, 79, 92, 0.96) 100%);
+  border-color: #00D5E8;
+  box-shadow: 0 0 32px rgba(0, 213, 232, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  transform: translateY(-1px);
+}
+
+.showroom-gold-btn {
+  background: linear-gradient(180deg, rgba(212, 175, 55, 0.24) 0%, rgba(64, 50, 14, 0.92) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  box-shadow: 0 0 24px rgba(212, 175, 55, 0.14), inset 0 1px 0 rgba(255, 240, 190, 0.18);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.showroom-gold-btn:hover {
+  border-color: #E5C76B;
+  box-shadow: 0 0 32px rgba(212, 175, 55, 0.28), inset 0 1px 0 rgba(255, 245, 210, 0.25);
+  transform: translateY(-1px);
+}
+
+.showroom-card-surface {
+  background: linear-gradient(180deg, rgba(16, 16, 18, 0.96) 0%, rgba(8, 8, 10, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.showroom-card-surface:hover {
+  border-color: rgba(0, 213, 232, 0.42);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.72), 0 0 28px rgba(0, 213, 232, 0.08);
+}
+
+.metallic-gold-text {
+  background: linear-gradient(180deg, #F6E299 0%, #D4AF37 58%, #9A781E 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.chrome-display-text {
+  background: linear-gradient(180deg, #FFFFFF 0%, #E6E8EB 55%, #9B9FA6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #242428;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3a3a42;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
